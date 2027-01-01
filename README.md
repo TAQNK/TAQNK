@@ -34,7 +34,7 @@ A cricket analytics application built to process and visualize IPL match data.
 - Explored Spring Batch for data processing.
 - **Tech:** Java, Spring Boot, Spring Batch, JPA, React, SQL.
 
-[View Repository →](https://github.com/TAQNK/IPL_dashboard)
+[View Repository →](https://github.com/TAQNK/Ipl-Dashboard)
 
 ### 3. Qullix — Library Management System
 
